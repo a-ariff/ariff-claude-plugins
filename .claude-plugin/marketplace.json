@@ -124,16 +124,6 @@
       ]
     },
     {
-      "name": "canvas-api",
-      "source": "./plugins/canvas-api",
-      "description": "Canvas LMS API connection guide and MCP tools reference",
-      "version": "1.0.0",
-      "category": "skills",
-      "tags": [
-        "skills"
-      ]
-    },
-    {
       "name": "ci-cd-helper",
       "source": "./plugins/ci-cd-helper",
       "description": "name: ci-cd-helper",
@@ -331,16 +321,6 @@
       "category": "agents",
       "tags": [
         "agents"
-      ]
-    },
-    {
-      "name": "manage-smithery-deployment",
-      "source": "./plugins/manage-smithery-deployment",
-      "description": "name: manage-smithery-deployment",
-      "version": "1.0.0",
-      "category": "skills",
-      "tags": [
-        "skills"
       ]
     },
     {
@@ -549,16 +529,6 @@
       "name": "smart-routing",
       "source": "./plugins/smart-routing",
       "description": "Model-specific task routing with Opus for planning, Sonnet for execution, Haiku for quick tasks",
-      "version": "1.0.0",
-      "category": "agents",
-      "tags": [
-        "agents"
-      ]
-    },
-    {
-      "name": "smithery-deployment-agent",
-      "source": "./plugins/smithery-deployment-agent",
-      "description": "Manages Canvas Student MCP Server deployment to Smithery AI platform. Use for publishing servers, managing Cloudflare workers, and handling OAuth configuration on ariff.dev domain.",
       "version": "1.0.0",
       "category": "agents",
       "tags": [

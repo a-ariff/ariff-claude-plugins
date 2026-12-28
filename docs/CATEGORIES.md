@@ -24,8 +24,8 @@ Quick action via /command           --> Use a COMMAND
 
 ## Detailed guides
 
-- [Agents Guide](./AGENTS.md) -- all 22 agents with descriptions and examples
-- [Skills Guide](./SKILLS.md) -- all 26 skills with descriptions and examples
+- [Agents Guide](./AGENTS.md) -- all 21 agents with descriptions and examples
+- [Skills Guide](./SKILLS.md) -- all 25 skills with descriptions and examples
 - [Hooks Guide](./HOOKS.md) -- all 3 hooks, 22 supported events, how to create your own
 - [Commands Guide](./COMMANDS.md) -- all 2 commands with usage
 - [Plugin Structure](./PLUGIN_STRUCTURE.md) -- how to create your own plugins

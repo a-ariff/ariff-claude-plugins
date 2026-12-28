@@ -44,7 +44,7 @@ Or use the slash command shortcut if the skill supports it:
 /deep-search "react hooks best practices"
 ```
 
-## All 26 skills
+## All 25 skills
 
 ### Superpowers (9)
 
@@ -95,7 +95,7 @@ Meta-skill that helps you discover and combine other skills. Use when you're not
 
 Example: "What superpowers should I use for this refactoring project?"
 
-### Development skills (12)
+### Development skills (11)
 
 Practical tools for everyday development work.
 
@@ -113,11 +113,6 @@ Example: "Use plugin-creator to help me build a custom database agent"
 Plugin validation and quality checks. Verifies structure, manifest, and content quality.
 
 Example: "Use plugin-checker to validate my new plugin before publishing"
-
-**canvas-api**
-Canvas LMS API integration guide. Covers authentication, endpoints, and MCP tools for university course management.
-
-Example: "Use the canvas-api skill to fetch my course assignments"
 
 **api-docs-generator**
 Generate API documentation from code. Reads endpoints, parameters, and responses to create comprehensive docs.

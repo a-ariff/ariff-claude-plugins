@@ -58,7 +58,7 @@ Claude picks the agent based on the task description. You can also be explicit:
 "Use the qa-engineer agent to create a test plan for the payment module"
 ```
 
-## All 22 agents
+## All 21 agents
 
 ### Development agents (8)
 
@@ -153,10 +153,7 @@ Validates package dependencies before changes. Prevents version conflicts, missi
 **rollback-planner**
 Plans how to undo changes before making them. Ensures every action has a safe rollback path.
 
-### Specialized agents (3)
-
-**smithery-deployment-agent**
-Deploys MCP servers to Smithery. Handles Cloudflare worker deployment, OAuth configuration, and server management.
+### Specialized agents (2)
 
 **smart-routing**
 Routes tasks to the optimal Claude model. Uses Opus for complex reasoning, Sonnet for general tasks, Haiku for quick lookups.

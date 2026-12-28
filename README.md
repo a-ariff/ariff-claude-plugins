@@ -2,14 +2,14 @@
 
 <div align="center">
 
-[![Plugins](https://img.shields.io/badge/plugins-65-blue?style=for-the-badge)](./marketplace.json)
-[![Agents](https://img.shields.io/badge/agents-24-green?style=for-the-badge)](./plugins)
-[![Skills](https://img.shields.io/badge/skills-34-orange?style=for-the-badge)](./plugins)
+[![Plugins](https://img.shields.io/badge/plugins-62-blue?style=for-the-badge)](./marketplace.json)
+[![Agents](https://img.shields.io/badge/agents-23-green?style=for-the-badge)](./plugins)
+[![Skills](https://img.shields.io/badge/skills-32-orange?style=for-the-badge)](./plugins)
 [![Hooks](https://img.shields.io/badge/hooks-5-red?style=for-the-badge)](./plugins)
 [![License](https://img.shields.io/badge/license-MIT-purple?style=for-the-badge)](./LICENSE)
 [![Stars](https://img.shields.io/github/stars/a-ariff/ariff-claude-plugins?style=for-the-badge)](https://github.com/a-ariff/ariff-claude-plugins/stargazers)
 
-**65 production-ready plugins for Claude Code -- autonomous agents, power skills, anti-hallucination suite, smart hooks, and custom commands**
+**62 production-ready plugins for Claude Code -- autonomous agents, power skills, anti-hallucination suite, smart hooks, and custom commands**
 
 Compatible with Claude Opus 4.6, Sonnet 4.6, and Haiku 4.5
 
@@ -55,19 +55,19 @@ git clone https://github.com/a-ariff/ariff-claude-plugins.git
 cd ariff-claude-plugins; .\scripts\install.ps1
 ```
 
-Done. Start a new Claude Code session and all 65 plugins are available.
+Done. Start a new Claude Code session and all 62 plugins are available.
 
 ---
 
 ## What's Inside
 
-### 65 Plugins in 4 Categories
+### 62 Plugins in 4 Categories
 
 ```
 ariff-claude-plugins/
 |
-|-- 24 Agents      autonomous workers that handle entire tasks
-|-- 34 Skills      methodologies and knowledge you can apply on demand
+|-- 23 Agents      autonomous workers that handle entire tasks
+|-- 32 Skills      methodologies and knowledge you can apply on demand
 |--  5 Hooks       automatic safeguards that run without you asking
 |--  2 Commands    slash commands for common workflows
 |
@@ -83,15 +83,15 @@ Agents are autonomous workers. You give them a task, they figure out the approac
 | **Development** | architect, backend-dev, frontend-dev, performance-engineer, qa-engineer, security-analyst, refactorer, autonomous-dev-assistant | Build, optimize, test, and secure code |
 | **Analysis** | sequential-thinker, project-planner, analyzer, mentor | Plan, analyze, reason through problems |
 | **Safety** | context-validator, intent-clarifier, pre-action-verifier, scope-boundary-checker, fact-checker, dependency-validator, rollback-planner | Validate before acting, catch mistakes early |
-| **Specialized** | smithery-deployment-agent, smart-routing, setup-orchestrator | Deploy MCP servers, route to optimal models, configure environments |
+| **Specialized** | smart-routing, setup-orchestrator | Route to optimal models, configure environments |
 
-### Skills (26) -- apply proven methodologies
+### Skills (25) -- apply proven methodologies
 
 Skills are knowledge and methodology files that Claude loads when relevant. They teach Claude how to approach specific types of problems.
 
 **Superpowers (9):** brainstorming, writing-plans, executing-plans, subagent-driven-development, verification-before-completion, root-cause-tracing, defense-in-depth, when-stuck, using-superpowers
 
-**Development (12):** github, plugin-creator, plugin-checker, canvas-api, api-docs-generator, ci-cd-helper, code-reviewer, commit-message-generator, error-explainer, performance-optimizer, pr-analyzer, refactor-assistant
+**Development (11):** github, plugin-creator, plugin-checker, api-docs-generator, ci-cd-helper, code-reviewer, commit-message-generator, error-explainer, performance-optimizer, pr-analyzer, refactor-assistant
 
 **Testing (3):** security-scanner, tdd-workflow, test-writer
 
@@ -272,7 +272,7 @@ Then type:
 /browse
 ```
 
-You should see all 65 plugins listed. If you see them, installation is complete.
+You should see all 62 plugins listed. If you see them, installation is complete.
 
 ### How it works
 
@@ -296,7 +296,7 @@ You should see all 65 plugins listed. If you see them, installation is complete.
 
 ### Install a single plugin
 
-Don't want all 65? Install just what you need:
+Don't want all 62? Install just what you need:
 
 **macOS / Linux:**
 ```bash
@@ -457,9 +457,9 @@ flowchart TD
 ### Plugin distribution
 
 ```mermaid
-pie title 65 Plugins by Category
-    "Agents (24)" : 24
-    "Skills (34)" : 34
+pie title 62 Plugins by Category
+    "Agents (23)" : 23
+    "Skills (32)" : 32
     "Hooks (5)" : 5
     "Commands (2)" : 2
 ```
@@ -475,7 +475,7 @@ flowchart LR
     C -->|WSL| D
     D --> F["~/.claude/"]
     E --> G["%USERPROFILE%\.claude\"]
-    F --> H["65 plugins ready"]
+    F --> H["62 plugins ready"]
     G --> H
 
     style A fill:#4CAF50,color:#fff
@@ -548,9 +548,9 @@ my-plugin/
 
 | Metric | Count |
 |--------|-------|
-| Total plugins | 65 |
-| Agents | 24 (37%) |
-| Skills | 34 (52%) |
+| Total plugins | 62 |
+| Agents | 23 (37%) |
+| Skills | 32 (52%) |
 | Hooks | 5 (8%) |
 | Commands | 2 (3%) |
 | Anti-hallucination suite | 12 (included in counts above) |
@@ -564,8 +564,8 @@ my-plugin/
 ## Documentation
 
 ### Guides (start here)
-- [Agents Guide](./docs/AGENTS.md) -- what agents are, all 24 agents with descriptions and examples
-- [Skills Guide](./docs/SKILLS.md) -- what skills are, all 34 skills with descriptions and examples
+- [Agents Guide](./docs/AGENTS.md) -- what agents are, all 23 agents with descriptions and examples
+- [Skills Guide](./docs/SKILLS.md) -- what skills are, all 32 skills with descriptions and examples
 - [Hooks Guide](./docs/HOOKS.md) -- what hooks are, all 22 supported events, how to create your own
 - [Commands Guide](./docs/COMMANDS.md) -- what commands are, all 2 commands with usage
 
@@ -595,7 +595,6 @@ my-plugin/
 
 ### For students
 - Mentor agent explains concepts at your level
-- Canvas API skill integrates with university LMS
 - Sequential-thinker breaks complex problems into steps
 - Writing-plans skill teaches you to plan before coding
 
@@ -617,7 +616,7 @@ Contributions welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 | Feature | This marketplace | Typical repos |
 |---------|-----------------|---------------|
-| Production-tested | Yes, 65 plugins | 5-10 experimental plugins |
+| Production-tested | Yes, 62 plugins | 5-10 experimental plugins |
 | Documentation | Full guides, visual diagrams, examples | Basic README |
 | Safety layer | 7 checker agents + 5 hooks | None |
 | Model support | Opus 4.6, Sonnet 4.6, Haiku 4.5 | Single model |
